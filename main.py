@@ -10,7 +10,7 @@ import os
 def build_sentence() -> str:
     upgrade = "a soft-boiled egg with a jammy golden yolk"
     payoff = "that melts into the broth"
-    finish = "turning cheap noodles into a silky, restaurant-grade ramen"
+    finish = "turning a 50-cent pack into silky, restaurant-grade ramen"
     return f"Drop in {upgrade} {payoff}, {finish}."
 
 
